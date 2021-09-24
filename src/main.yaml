@@ -1,0 +1,40 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 开篇
+
+  内容:
+    - 图文:
+        # A1-1
+        图片: https://static.cleword.cn/images/7qTjhgfT2hmjsEIXDfZ4C.png
+        文本: |
+          ## 欢迎来到
+          ### 「创新设计前沿」课程
+          点击屏幕进入下一页
+
+    - 图文:
+        ## 图A1-2
+        图片: https://static.cleword.cn/images/jTL8_eT1Dr_dAdPTqdihR.png
+        文本: |
+              ## Hi！你好呀！
+              <点击屏幕继续>
+  
+    - 文本: |
+        # 你是谁？
+         <点击屏幕继续>
+
+    - 图文:
+        图片: https://static.cleword.cn/images/jTL8_eT1Dr_dAdPTqdihR.png
+        文本: |
+              ### 我是本节课的AI助教浙小江！
+
+    - 图文:
+        图片: https://static.cleword.cn/uploads/0b5ad2ca/dwZ-XfGn5OBV9kLEUVnIp.png
+        文本: |
+              ### 点击Enter!
+              ### 和我一起开启学习新世界~🎈
+
+    - 跳转: 01主内容
+
+  
+    
